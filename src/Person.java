@@ -12,7 +12,7 @@ public class Person {
 		return this.name;
 	}
 	
-	public int getAge() {  //getNameでフィールドの値の取得→呼び出し元に返す
+	public int getAge() {  //
 		return this.age;
 	}
 	

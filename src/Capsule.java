@@ -3,7 +3,8 @@ public class Capsule {
 	public static void main(String[] args) {
 		
 		Person taro = new Person("山田太郎",20);
-		System.out.println(taro.getAge());
+		System.out.println(taro.getName());  // 演習2の(taro.name())はエラー。演習3で(taro.name)にして表示。
+		System.out.println(taro.getAge());   
 		
 		taro.setName("花子");
 		System.out.println(taro.getName());
